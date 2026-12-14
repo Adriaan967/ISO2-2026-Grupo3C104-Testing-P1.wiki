@@ -13,11 +13,18 @@ El programa calcula el coste de una estancia en un aparcamiento utilizando las s
 
 ## Reparto del trabajo
 
-- **Paso 1 — Implementación del programa:** Adrián y Aitana.
-- **Paso 2 — Diseño de casos de prueba:** Fernando y Carlos.
-- **Paso 3 — Implementación de pruebas JUnit:** Natalia y Juan.
+- **Paso 1 — Implementación del programa:** Adrián (`Adriaan967`) y Aitana (`aitanamacias11`).
+- **Paso 2 — Diseño de casos de prueba:** Fernando (`SlowlyFlow9`) y Carlos (`CarlosLM11`).
+- **Paso 3 — Implementación de pruebas JUnit:** Natalia (`NataliaLopez27`) y Juan (`JuanMoraga9`).
 
 ## Documentación de pruebas
 
 - [Casos de prueba (PDF)](ISO2-2026-Grupo3C104-Testing-P1.pdf)
 - [Informes de pruebas](Informes-de-pruebas)
+
+## Uso de IA
+
+- **Diseño de casos (Fernando y Carlos), Claude Sonnet 5.5:** casos each use y respuesta a la reflexión.
+- **Pruebas JUnit (Natalia y Juan), Claude Opus 5.5:** escritura del código de las pruebas.
+- **Revisión final (14/12), Claude Code con Claude Sonnet 5.5:** sustituir el método del repositorio por el analizado en el diseño, adaptar las pruebas y el `pom.xml` y generar los informes.
+- **Implementación (Adrián y Aitana):** pendiente de indicar.
