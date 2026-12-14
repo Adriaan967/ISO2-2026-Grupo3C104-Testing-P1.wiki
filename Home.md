@@ -19,6 +19,5 @@ El programa calcula el coste de una estancia en un aparcamiento utilizando las s
 
 ## Documentación de pruebas
 
-El documento PDF de los casos de prueba se añadirá cuando esté terminado.
-
-Los resultados de las pruebas JUnit y los informes de Surefire y JaCoCo se incorporarán una vez implementados y verificados.
+- [Casos de prueba (PDF)](ISO2-2026-Grupo3C104-Testing-P1.pdf)
+- [Informes de pruebas](Informes-de-pruebas)
