@@ -27,4 +27,4 @@ El programa calcula el coste de una estancia en un aparcamiento utilizando las s
 - **Diseño de casos (Fernando y Carlos), Claude Sonnet 5.5:** casos each use y respuesta a la reflexión.
 - **Pruebas JUnit (Natalia y Juan), Claude Opus 5.5:** escritura del código de las pruebas.
 - **Revisión final (14/12), Claude Code con Claude Sonnet 5.5:** sustituir el método del repositorio por el analizado en el diseño, adaptar las pruebas y el `pom.xml` y generar los informes.
-- **Implementación (Adrián y Aitana):** pendiente de indicar.
+- **Implementación del programa (Adrián y Aitana), ChatGPT (OpenAI, GPT-6):** ayuda con la organización del proyecto Maven y los comandos de GitHub.
